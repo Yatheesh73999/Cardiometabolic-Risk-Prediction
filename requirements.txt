@@ -1,0 +1,8 @@
+joblib>=1.2,<2
+matplotlib>=3.7,<4
+numpy>=1.24,<3
+pandas>=2.0,<4
+scikit-learn>=1.2,<2
+seaborn>=0.12,<1
+tensorflow>=2.15,<3
+notebook>=7,<8
